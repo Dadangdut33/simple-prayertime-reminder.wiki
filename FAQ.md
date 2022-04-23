@@ -8,4 +8,4 @@ This app works just like any other prayer time/reminder app, it shows prayer tim
 You can check out the [wiki](https://github.com/Dadangdut33/simple-prayertime-reminder/wiki) on [this section](https://github.com/Dadangdut33/simple-prayertime-reminder/wiki/Options).
 
 ## My location is incorrect help
-You can set the location manually in the settings. For more info check on the [options](https://github.com/Dadangdut33/simple-prayertime-reminder/wiki/Options) section of the wiki
+You can set the location manually in the settings. For more info check on the [options](https://github.com/Dadangdut33/simple-prayertime-reminder/wiki/Options) section of the wiki.
