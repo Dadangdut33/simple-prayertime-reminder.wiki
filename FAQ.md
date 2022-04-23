@@ -9,3 +9,6 @@ You can check out the [wiki](https://github.com/Dadangdut33/simple-prayertime-re
 
 ## My location is incorrect help
 You can set the location manually in the settings. For more info check on the [options](https://github.com/Dadangdut33/simple-prayertime-reminder/wiki/Options) section of the wiki.
+
+## Does this work offline?
+Yes, the app works offline, internet connection is only needed for location detecting (there is also an offline method if an internet connection is not present) and version checking.
