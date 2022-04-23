@@ -4,9 +4,7 @@
 
 Welcome to Simple PrayerTime Reminder Wiki!
 
-# Getting Started
-- FAQ - Frequently Asked Questions
-- Options - Customizing user options 
-
-# Dev
-- Developing and Compiling
+# Navigation
+- [FAQ](https://github.com/Dadangdut33/simple-prayertime-reminder/wiki/FAQ) - Frequently Asked Questions
+- [Options](https://github.com/Dadangdut33/simple-prayertime-reminder/wiki/Options) - Customizing user options 
+- [Dev](https://github.com/Dadangdut33/simple-prayertime-reminder/wiki/Dev) - Developing and Compiling
