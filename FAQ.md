@@ -1,5 +1,5 @@
 ## Compatible platform
-This app can be used on Windows, MacOS, and Linux.
+This app can be used on Windows and Linux. It should also work on MacOS but unfortunately, I haven't tested it.
 
 ## What is this app for
 This app works just like any other prayer time/reminder app, it shows prayer time schedule for a specific location/date and the reminder for it.
