@@ -6,9 +6,7 @@ Welcome to Simple PrayerTime Reminder Wiki!
 
 # Getting Started
 - FAQ - Frequently Asked Questions
-- Setup/Installation - Installation of the App 
 - Options - Customizing user options 
-- Uninstallation - Uninstalling the app
 
 # Dev
 - Developing and Compiling
