@@ -72,17 +72,6 @@ Set adhan's mp3 file
 
 The timezone to be used to show the prayer times
 
-# API Key
-
-### Mode
-
-`Auto` -> Use default API key \
-`Manual` -> Enter your own API key that you get from [Freegoip](https://freegeoip.app/)
-
-### Key
-
-Enter your own API key that you get from [Freegoip](https://freegeoip.app/). You can verify the API key by pressing the magnifier icon on the textbox.
-
 # Location
 
 What's important for this user option is the `latitude` and `longitude` values. They are used to get the prayer times.
